@@ -1,0 +1,113 @@
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(#eaf6ff, #f4e1b9);
+  text-align: center;
+  margin: 0;
+  padding: 50px;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  color: #03045e;
+}
+
+img {
+  width: 300px;
+  border: 4px solid orange;
+  border-radius: 5px;
+}
+
+#hero-section {
+  color: #03045e;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+#title {
+  font-size: 40px;
+  margin: 0;
+}
+
+.tly {
+  color: #219ebc;
+  border-bottom: 4px double #03045e;
+  text-shadow: 1px 1px 1px darkblue;
+}
+
+.sub-heading {
+  font-size: 18px;
+  max-width: 800px;
+}
+
+#tourist-places-section {
+  display: flex;
+  flex-direction: column;
+}
+
+.places-gallery {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.place {
+  width: 375px;
+}
+
+h2 {
+  border-bottom: 1px solid black;
+}
+
+.food-gallery {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.food {
+  width: 375px;
+}
+
+h4 {
+  font-size: 18px;
+  color: #1d3557;
+}
+
+.place .description {
+  color: #0077b6;
+}
+
+.food .description {
+  color: #936639;
+}
+
+#footer {
+  width: 400px;
+  background: #9c6644;
+  color: #f5ebe0;
+  margin: 20px auto 0;
+  padding: 10px 20px;
+  font-size: 20px;
+  font-weight: 600;
+  font-style: italic;
+  border-radius: 10px;
+}
+
+button {
+  background: #a98467;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 20px;
+  margin-bottom: 20px;
+  color: #f1faee;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #cda281;
+}
